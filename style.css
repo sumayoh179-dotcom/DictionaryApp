@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: blueviolet;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  color: white;
+}
+
+.card {
+  width: auto;
+  background-color: black;
+  padding: 3rem 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 0 .5rem rgba(0, 0, 0, .8);
+}
+
+.property {   /* rename from .prpperty if you like */
+  display: flex;
+  align-items: center;
+  margin: 1rem;
+  column-gap: 1rem;
+}
+
+.search-form input,
+.search-form button {
+  flex-basis: 70%;
+  font-size: 1rem;
+  padding: .6rem 1rem;
+  outline: none;
+  border: none;
+  background-color: transparent;
+  color: white;
+}
+
+.search-form button {
+  flex-basis: 30%;
+  cursor: pointer;
+  border-left: 1px solid;
+}
+
+.search-form button:hover {
+  background-color: white;
+  color: black;
+  box-shadow: 0 0 .5rem #fff,
+              inset 0 0 .5rem rgba(0, 0, 0, .8);
+}
